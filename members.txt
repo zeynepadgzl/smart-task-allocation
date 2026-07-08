@@ -1,0 +1,5 @@
+Zeynep,video_editing,20
+Yusuf,lojistik,20
+Esma,sosyal_medya,20
+mukaddes,Veri Analizi,40
+mahmut,Sponsorluk,0

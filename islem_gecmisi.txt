@@ -1,0 +1,16 @@
+[2026-07-03 20:41:14] GÖREV ATANDI: 'kurgu' görevi Zeynep isimli üyeye verildi. Yeni yükü: %20
+[2026-07-03 20:49:44] GÖREV ATANDI: 'kurgu' görevi Zeynep isimli üyeye verildi. Yeni yükü: %40
+[2026-07-03 20:57:22] GÖREV ATANDI: 'kurgu' görevi Zeynep isimli üyeye verildi. Yeni yükü: %60
+[2026-07-03 20:57:32] GÖREV BİTTİ: Zeynep bir görevi tamamladı. Yeni yükü: %40
+[2026-07-05 00:18:18] GRAFİK: Canlı performans grafiği görüntülendi.
+[2026-07-05 00:18:42] GRAFİK: Canlı performans grafiği görüntülendi.
+[2026-07-05 00:22:03] YENİ ÜYE: 'mukaddes' ekibe Veri Analizi alanında eklendi.
+[2026-07-05 00:22:24] GÖREV ATANDI: 'evrak kontrol' (Veri Analizi) -> mukaddes
+[2026-07-05 14:45:29] GÖREV ATANDI: 'aylık rapor' (Veri Analizi) -> mukaddes
+[2026-07-05 14:45:36] GRAFİK: Canlı performans grafiği görüntülendi.
+[2026-07-05 14:45:48] GÖREV BİTTİ: Zeynep bir görevi tamamladı.
+[2026-07-05 14:45:50] GRAFİK: Canlı performans grafiği görüntülendi.
+[2026-07-05 14:46:07] YENİ ÜYE: 'mahmut' ekibe Sponsorluk alanında eklendi.
+[2026-07-05 18:55:00] GÖREV ATANDI: 'video editi' (Veri Analizi) -> mukaddes
+[2026-07-05 18:55:05] GRAFİK: Canlı performans grafiği görüntülendi.
+[2026-07-05 18:55:21] GÖREV BİTTİ: mukaddes bir görevi tamamladı.
